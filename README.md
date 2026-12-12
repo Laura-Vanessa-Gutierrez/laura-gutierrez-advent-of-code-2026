@@ -8,6 +8,8 @@ En este repositorio iré subiendo mis soluciones en Python para los ejercicios d
 - `problema1.2.py`: Y esta es la solución de la segunda parte del día 1.
 - `problema2.py`: Después está el problema resuelto del día 2 pero de la primera parte.
 - `problema2.2.py`: Y ahora está de igual forma resuelta la segunda parte del día 2.
+- `problema3.py`: También está aquí la solución de la primera parte del día 3.
+- `problema3.2.py`: Y de igual forma está ya la segunda parte del día 3.
 
 ## Requisitos
 
